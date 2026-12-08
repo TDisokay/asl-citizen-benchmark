@@ -1,0 +1,43 @@
+# Environments and Python build products
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.verification/
+
+# Local credentials and editor state
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Dataset, extracted features, downloaded models, and training weights
+/data/
+/splits/
+/frame_cache/
+/skeletons/
+/checkpoints/
+/mediapipe_models/
+*.pt
+*.pth
+*.npy
+*.npz
+*.cache
+*.task
+*.mp4
+*.avi
+
+# Local logs and duplicate submission archives
+*.log
+/output.txt
+*.zip

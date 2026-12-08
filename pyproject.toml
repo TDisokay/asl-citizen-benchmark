@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asl-citizen-benchmark"
+version = "0.1.0"
+description = "RGB video and skeletal landmark benchmarks for ASL Citizen"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "torch==2.6.0",
+    "torchvision==0.21.0",
+    "numpy>=1.26,<3",
+    "pandas>=2.2,<3",
+    "opencv-python-headless>=4.10,<5",
+    "matplotlib>=3.9,<4",
+    "tqdm>=4.66,<5",
+]
+
+[project.optional-dependencies]
+video = ["decord==0.6.0"]
+preprocess = ["mediapipe>=0.10.14,<0.11"]
+profile = ["fvcore==0.1.5.post20221221"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["asl_citizen*"]

@@ -1,0 +1,2 @@
+# Install the package and optional pipeline dependencies from pyproject.toml.
+-e .[video,preprocess,profile]
